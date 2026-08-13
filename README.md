@@ -125,6 +125,5 @@ This project was built to practice backend development concepts including:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Bitayan Mandal**
 
-GitHub: [Your GitHub Profile]
